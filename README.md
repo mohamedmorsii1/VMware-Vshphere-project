@@ -4,8 +4,8 @@ This repository documents the end-to-end design and deployment of a robust VMwar
 ## 🏗️ Technical Blueprint
 The infrastructure is designed to emulate production-grade environments, focusing on traffic segmentation and hardware abstraction.
 ## Infrastructure Components
-*Hypervisors: 3x ESXi 6.7 Nodes (Triple-Host Cluster)
-*Management: VMware vCenter Server Appliance (VCSA) 6.7
+* Hypervisors: 3x ESXi 6.7 Nodes (Triple-Host Cluster)
+* Management: VMware vCenter Server Appliance (VCSA) 6.7
 *Storage: Linux-based NFS Datastore (Ubuntu)
 *Virtualization Topology: Nested architecture deployed on VMware Workstation
 ## Networking Logic
